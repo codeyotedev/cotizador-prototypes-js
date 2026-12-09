@@ -6,7 +6,7 @@ Fue desarrollado como ejercicio del curso **JavaScript Moderno: Guía Definitiva
 
 ## Demo
 
-[Ver el proyecto en GitHub Pages](https://cristhianychr.github.io/cotizador-prototypes-js/)
+[Ver el proyecto en GitHub Pages](https://codeyotedev.github.io/cotizador-prototypes-js/)
 
 ## Vista previa
 
@@ -85,7 +85,7 @@ No es necesario instalar dependencias para ejecutar la versión incluida en el r
 1. Clona el repositorio:
 
    ```bash
-   git clone https://github.com/cristhianychr/cotizador-prototypes-js.git
+   git clone https://github.com/codeyotedev/cotizador-prototypes-js.git
    ```
 
 2. Accede a la carpeta:
